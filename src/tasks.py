@@ -136,7 +136,7 @@ def CNN() -> Sequential:
     return model
 
 
-def train(batch_size: int = 32, epochs: int = 10) -> Tuple[Sequential, DirectoryIterator]:
+def train(batch_size: int = 32, epochs: int = 30) -> Tuple[Sequential, DirectoryIterator]:
     """
     Train the CNN model on the pet images dataset.
     
